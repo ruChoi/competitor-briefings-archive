@@ -1,0 +1,14 @@
+{
+  "name": "competitor-briefings-archive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "경쟁사 동향 브리핑 아카이브 — 카드 인덱스 + 브리핑 상세 정적 사이트",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "marked": "^12.0.0"
+  }
+}
